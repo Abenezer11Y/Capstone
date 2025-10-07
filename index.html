@@ -1,0 +1,22 @@
+<section>
+<img class="mySlides" src="Screenshot 2025-02-05 154227.png" style="height:500px; width:1000px;" alt="hehehe 1">
+<img class="mySlides" src="Screenshot 2025-04-21 103306.png" style="height:500px; width:1340px;" alt="hehehe 2">
+<img class="mySlides" src="wavy-black-white-background.jpg" style="height:500px; width:1340px;" alt="hehehe 3">
+</section>
+<a href="capstone.html"><button style="color: white; background-color: lime;">Send me back</button></a>
+<script>
+var myIndex = 0; 
+carousel(); 
+
+function carousel() { 
+var i;
+var x = document.getElementsByClassName("mySlides");
+for ( i = 0; i < x.length; i++) {
+x[i].style.display = "none";
+}
+myIndex++;
+if (myIndex > x.length) {myIndex = 1}
+x[myIndex-1].style.display = "block";
+setTimeout(carousel, 3000);
+}
+</script>
