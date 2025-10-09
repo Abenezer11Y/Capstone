@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Capstone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topnav">
+        <a href="main.html" class="active">Home</a>
+        <a href="#">About Us</a>
+        <a href="index.html">Gallery</a>
+        <a href="#">Services</a>
+        <a href="#">Offer</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <section>
+        <img src="pexels-arist-creathrive-1183525-2253573.jpg" alt="Pickamama" width="400px" class="hehehe">
+        <img src="pexels-eberhardgross-1421903.jpg" alt="Pickadada" width="400px" class="hehehe">
+        <img src="pexels-therato-1933239.jpg" alt="Pickabratha" width="400px" class="hehehe">
+    </section>
+
+    <script>
+        var inx = 0;
+        slider();
+
+        function slider(){
+            var i;
+            var x = document.getElementsByClassName("hehehe");
+
+            for(i=0;i < x.length; i++){
+                x[i].style.display = "none";
+            }
+            inx++;
+            if(inx > x.length){
+                inx = 1;
+            }
+            x[inx-1].style.display = "block";
+            setTimeout(slider, 3000);
+        }
+    </script>
+</body>
+</html>
